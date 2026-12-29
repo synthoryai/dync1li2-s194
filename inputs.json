@@ -1,0 +1,248 @@
+{
+  "153": {
+    "study_id": "f1c59a53-ab7c-11e9-9a07-0a80fada099c",
+    "files": [
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_Proteome.sample.txt",
+        "bytes": 6984,
+        "md5": "4789bb73f5db9f1779e3fb172d48eb70",
+        "id": "1c38a111-7d02-44e8-a150-8bf419109244",
+        "category": "Protein Assembly",
+        "sha256": "57da895d27fa9fba7b0321e5cbcdd4e8a5abd45b2691077203976e1c396820ad"
+      },
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_Proteome.tmt10.tsv",
+        "bytes": 95159608,
+        "md5": "470ba046c90a569745390065ac7fd5ae",
+        "id": "a7d0a7f7-c49f-4701-a4e4-47a74a600816",
+        "category": "Protein Assembly",
+        "sha256": "345122222689360c9430b3795336e34f612531fc38bb55c87c001aaff8e0778a"
+      }
+    ],
+    "bio_sha256": "8e85995c8380b355dcc79212a140f1b68db5cd3a1e35eca23af860491cd05e7e",
+    "dx_sha256": "7c2329d7ceffe4e0b573e138146bb3bccc789e35fc7275d9d8225d9186c3e02f"
+  },
+  "149": {
+    "study_id": "f1c59f58-ab7c-11e9-9a07-0a80fada099c",
+    "files": [
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_Phosphoproteome.sample.txt",
+        "bytes": 7159,
+        "md5": "e10cf302f0c4211f175ad0d48414c724",
+        "id": "558fa5b3-fa58-4818-b249-0f8a690ceebb",
+        "category": "Protein Assembly",
+        "sha256": "d0f97aab45136ec7597c7808a33dc363e294a4e615a067edf74fa76814317115"
+      },
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_Phosphoproteome.phosphosite.tmt10.tsv",
+        "bytes": 72415373,
+        "md5": "eb899fb4a124af07e23f79ec74bce47a",
+        "id": "8855d018-bdc6-4ea7-a96a-f0c7db78f90c",
+        "category": "Protein Assembly",
+        "sha256": "bed30dc9bd4159210878bbe5b6338ecf02e214524878578b3a4168e71a06909f"
+      }
+    ],
+    "bio_sha256": "8e85995c8380b355dcc79212a140f1b68db5cd3a1e35eca23af860491cd05e7e"
+  },
+  "219": {
+    "study_id": "9dc23e84-ebff-40b8-844b-5c41a3a7384b",
+    "files": [
+      {
+        "name": "Academia_Sinica_LUAD100_Proteome_v2.label.txt",
+        "bytes": 928,
+        "md5": "219709c3797203db6b29b3d31eca9473",
+        "id": "08c3857b-500a-4a30-9025-c2e45a158822",
+        "category": "Protein Assembly",
+        "sha256": "c260d9a12bdf38bbd5f693b4847cb5028fecc1e25a353a9140053273351eb8cf"
+      },
+      {
+        "name": "Academia_Sinica_LUAD100_Proteome_v2.sample.txt",
+        "bytes": 365283,
+        "md5": "2db531f5e13609169f286e2fb8377308",
+        "id": "255b48a9-085e-4c18-9581-ce56d81d4bc5",
+        "category": "Protein Assembly",
+        "sha256": "c3bbd52d1d6c1e6a7cc866b39ec29c0af7310816777ede084d46f76eb27a7787"
+      },
+      {
+        "name": "Academia_Sinica_LUAD100_Proteome_v2.tmt10.tsv",
+        "bytes": 182815648,
+        "md5": "6fd43dda8a8ccc1a070b223105bc7024",
+        "id": "cd11bea1-b546-449a-b1fd-36d8bbbd33df",
+        "category": "Protein Assembly",
+        "sha256": "321944cb04ab19a49b6f8d7788250efdda44bcd27d06510a3d4ec5be73b64b85"
+      },
+      {
+        "name": "PDC000219_PDC000220_TMT10_Label_to_Sample_Mapping_File.xlsx",
+        "bytes": 24418,
+        "md5": "d1ccda62a2b9a08489cd459b05a33390",
+        "id": "e2dbc908-fb69-40fc-a961-d426c443036e",
+        "category": "Other Metadata",
+        "sha256": "1d6c9a136899da755691c8e3ae01509a521022da1f67a55d0dd95624e36a76cc"
+      }
+    ],
+    "bio_sha256": "0c2cdd650915c54b98518efbb1655e1aac7278d3846724c2f18f1e8714168ee0",
+    "dx_sha256": "374e1b13a40a0211c933607ac3f0f1c6bdeff51740a60c9c58c3e0ed3652edad"
+  },
+  "220": {
+    "study_id": "96296e87-89a4-11ea-b1fd-0aad30af8a83",
+    "files": [
+      {
+        "name": "Academia_Sinica_LUAD100_Phosphoproteome.label.txt",
+        "bytes": 975,
+        "md5": "57af9070048f6f4a7a32ea686291e83b",
+        "id": "4dbf7153-b6f1-4f78-9ca3-313785d5995f",
+        "category": "Protein Assembly",
+        "sha256": "ce0c772033677eeea06613b42772d76a831b863e57fe90e416c562602fc8ca96"
+      },
+      {
+        "name": "Academia_Sinica_LUAD100_Phosphoproteome.phosphosite.tmt10.tsv",
+        "bytes": 70116397,
+        "md5": "e24570d8b3893e5c1c45307664230012",
+        "id": "ebf7bd08-225c-48c5-8552-caad105168dd",
+        "category": "Protein Assembly",
+        "sha256": "3aabbf41f1fda80c9c99ef54cb6132bea3e91002dcffaf694c14c0dcd7f6c76c"
+      },
+      {
+        "name": "Academia_Sinica_LUAD100_Phosphoproteome.sample.txt",
+        "bytes": 129619,
+        "md5": "2110dcdedb0a32c9212160ce129c51d3",
+        "id": "f4c31954-6025-4aa6-b2b7-41ac1dceb966",
+        "category": "Protein Assembly",
+        "sha256": "93b2b315e2e2aa74715c21120690c6724278e8289182a375cbdddd713c78bdd0"
+      }
+    ],
+    "bio_sha256": "28eb7b1d3284744d905dbf480910f761a8dfc1684a1277b7bb9974c4fa125c0a"
+  },
+  "489": {
+    "study_id": "9b31480a-a729-49f7-8663-81ef283c9bec",
+    "files": [
+      {
+        "name": "CPTAC3_LUAD_Confirmatory_Proteome.tmt11.tsv",
+        "bytes": 116396762,
+        "md5": "746b06237a66403fc9b77d31ffc16a96",
+        "id": "c28cebaf-6bd2-4596-8e63-e88ad9715de8",
+        "category": "Protein Assembly",
+        "sha256": "5806501d37b80f34909e8aad860f62e8670a5c4584ee383bf6c89dd65ccbfc09"
+      },
+      {
+        "name": "CPTAC3_LUAD_Confirmatory_Proteome.sample.txt",
+        "bytes": 9659,
+        "md5": "75aac24e4d02af02c4e03069fdc6f11f",
+        "id": "e8b3d717-cfb8-4cc4-9756-782e65c66126",
+        "category": "Protein Assembly",
+        "sha256": "ce29bd50bb4481992a2dc40e43c38ff13bc2b539d5fd2e9d86742e9482dbdf33"
+      }
+    ],
+    "bio_sha256": "ff87a6f2be758b011c5418e03ba52424dc6b109484a0f272cae37974fed3e921",
+    "dx_sha256": "9c92ef1db6adac7af76b07c4160a3020152d78e818958fda4c817b3273e1df2c"
+  },
+  "490": {
+    "study_id": "3e39cf13-1abf-422c-b65d-e102f2c9a276",
+    "files": [
+      {
+        "name": "CPTAC3_LUAD_Confirmatory_Phosphoproteome.phosphosite.tmt11.tsv",
+        "bytes": 70124123,
+        "md5": "63644d8c1abf7c66c2d8ca4f4ddd098f",
+        "id": "4d2f2a6c-b2e9-4564-ae73-1868ab5b2f37",
+        "category": "Protein Assembly",
+        "sha256": "470aff645fbbf53c85bd0d0d9a1601055d5af7fa6edf5b6421a98ccef623acc3"
+      },
+      {
+        "name": "CPTAC3_LUAD_Confirmatory_Phosphoproteome.sample.txt",
+        "bytes": 9848,
+        "md5": "2912e61cbb5f28596afd6a9470140220",
+        "id": "a4fb3049-b22c-4d19-9df3-12423219f7be",
+        "category": "Protein Assembly",
+        "sha256": "502ff208e8fdd42c6f6506409894fc3483adaf88c8d499563265413657f3719c"
+      }
+    ],
+    "bio_sha256": "ff87a6f2be758b011c5418e03ba52424dc6b109484a0f272cae37974fed3e921"
+  },
+  "563": {
+    "study_id": "4c5d0549-45db-426f-91a0-74c9ea8493cb",
+    "files": [
+      {
+        "name": "Academia_Sinica_LUAD_ICPC_B_Proteome.sample.txt",
+        "bytes": 483637,
+        "md5": "9aebe39b99a39de463242dc5ee58f0dd",
+        "id": "18d979db-71d2-475d-bed4-844d217444c3",
+        "category": "Protein Assembly",
+        "sha256": "3a2cd4936f16b2142d2c168f98d52ca2e4773b1ca081a5e9d1c66255ddd31ffa"
+      },
+      {
+        "name": "Academia_Sinica_LUAD_ICPC_B_Proteome.tmt10.tsv",
+        "bytes": 121566765,
+        "md5": "441a6f4686793748bcecc90c4404f320",
+        "id": "21e48b62-4aff-449b-bad2-5ef672f33fce",
+        "category": "Protein Assembly",
+        "sha256": "92b3c2abe5da2f443983993edaa6c00f562f82807cd30702203f7cea5a7eda22"
+      }
+    ],
+    "bio_sha256": "56bd585e92758f3735c53bed80a8636c32574b100a6be9cedf0f4f63f1349b5b",
+    "dx_sha256": "b7be38e5f7c0a554780fe805873a3a78a1960145d3d22e0edd9d1dad191f0e9f"
+  },
+  "564": {
+    "study_id": "e4dc9f9b-9483-434c-bd0e-ac16c8c53ee2",
+    "files": [
+      {
+        "name": "Academia_Sinica_LUAD_ICPC_B_Phosphoproteome.phosphosite.tmt10.tsv",
+        "bytes": 116489894,
+        "md5": "7eb5822f5dbd963bf148e3ff1e0ea4d6",
+        "id": "73444b92-19ca-47ad-be93-d4f69818aaf0",
+        "category": "Protein Assembly",
+        "sha256": "df74e225860585e7ee8e4e6ce289fb53ce7b866c888e37f1a04a28abb9bf43a2"
+      },
+      {
+        "name": "Academia_Sinica_LUAD_ICPC_B_Phosphoproteome.sample.txt",
+        "bytes": 319010,
+        "md5": "3c0e3d43a83105cba7574f8dbfe3b294",
+        "id": "9ed5022f-6475-4aee-8542-6574fd0a1bde",
+        "category": "Protein Assembly",
+        "sha256": "4930de2cf25cd8868b27b037d1c6b331c36a464931dbb3f7d89d4073c685a2c2"
+      }
+    ],
+    "bio_sha256": "56bd585e92758f3735c53bed80a8636c32574b100a6be9cedf0f4f63f1349b5b"
+  },
+  "154": {
+    "study_id": "de58b336-06ad-11ea-8c2e-0a7b46c3918d",
+    "files": [
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_CompRef_Proteome.sample.txt",
+        "bytes": 788,
+        "md5": "b654d792e3c278360704f7b33613f41a",
+        "id": "b3201974-2521-4b44-9d34-4bd5051ad149",
+        "category": "Protein Assembly",
+        "sha256": "6620f53e07c281d4f9ec0e558f6518744aa2e91ba32fa456210db94c5e5d28ef"
+      },
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_CompRef_Proteome.tmt10.tsv",
+        "bytes": 10254221,
+        "md5": "8b2bed8f237b2b0f268907ff8a88e3d0",
+        "id": "bbb31643-4a35-4a52-89f4-8214a16d092a",
+        "category": "Protein Assembly",
+        "sha256": "5772c7174369df4e021c4a16be0447b02fab5d315222d31329fb5aa3e07270c5"
+      }
+    ]
+  },
+  "155": {
+    "study_id": "de58b64c-06ad-11ea-8c2e-0a7b46c3918d",
+    "files": [
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_CompRef_Phosphoproteome.sample.txt",
+        "bytes": 816,
+        "md5": "6fb7ea54f9707d65d73c3b993a6812cc",
+        "id": "4844726c-8702-4e19-a331-1a2156d8dda5",
+        "category": "Protein Assembly",
+        "sha256": "dfe1cb40b05de61d8e085585290334bf3ca33be8067b29758a38371858afa91f"
+      },
+      {
+        "name": "CPTAC3_Lung_Adeno_Carcinoma_CompRef_Phosphoproteome.phosphosite.tmt10.tsv",
+        "bytes": 8405830,
+        "md5": "327d464e147c1104698aa8ba199347ab",
+        "id": "4ad87f54-68d9-4822-a3bf-690d5c23be73",
+        "category": "Protein Assembly",
+        "sha256": "b1a24404b3bbb07a4965d614f995120d78e6304a6d90bf40037c22cd25e77719"
+      }
+    ]
+  }
+}

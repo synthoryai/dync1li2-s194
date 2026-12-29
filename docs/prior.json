@@ -1,0 +1,26 @@
+{
+  "url": "https://lilab.life.sjtu.edu.cn/PhosCancer/Data/Download/Corrected/LUAD_DE.tsv",
+  "sha256": "f712ace408b9f944b6c6c583b7ddc2b8abb4aa04cfbc191f278e59e2e26292ca",
+  "bytes": 3621647,
+  "rows": 27817,
+  "columns": [
+    "Site",
+    "TumorSampleSize",
+    "NormalSampleSize",
+    "TumorSampleMean",
+    "NormalSampleMean",
+    "log2FC",
+    "wilcoxP",
+    "wilcoxFDR"
+  ],
+  "exact_row": [
+    "sp|O43237|DC1L2_HUMAN|pS194",
+    "109",
+    "100",
+    "0.441610883090255",
+    "-0.472185192814403",
+    "0.97208751642937",
+    "4.89263190486037e-28",
+    "3.09314412948866e-25"
+  ]
+}

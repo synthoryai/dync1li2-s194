@@ -1,0 +1,524 @@
+{
+  "centering": {
+    "confirmatory": {
+      "protein": 9658,
+      "site": 4227
+    },
+    "discovery": {
+      "protein": 9068,
+      "site": 4476
+    },
+    "icpc_b": {
+      "protein": 9695,
+      "site": 8831
+    },
+    "recentered": {
+      "protein": 9750,
+      "site": 9013
+    },
+    "taiwan": {
+      "phospho": 3675,
+      "proteome": 8737
+    }
+  },
+  "cohorts": {
+    "confirmatory": {
+      "adjusted": {
+        "high": 1.77928535,
+        "level": 97.5,
+        "low": 1.49648479,
+        "mean": 1.63788507,
+        "n": 99,
+        "positive": 98
+      },
+      "adjustedPlex": {
+        "high": 1.84029289,
+        "level": 97.5,
+        "low": 1.43731843,
+        "mean": 1.63880566,
+        "n": 24,
+        "positive": 24
+      },
+      "assignment": {
+        "126C/127N": 24,
+        "127C/128N": 24,
+        "128C/129N": 23,
+        "129C/130N": 24,
+        "130C/131N": 4
+      },
+      "centered": {
+        "high": 1.14077502,
+        "level": 97.5,
+        "low": 0.881884707,
+        "mean": 1.01132986,
+        "n": 99,
+        "positive": 96
+      },
+      "centeredPlex": {
+        "high": 1.22239374,
+        "level": 97.5,
+        "low": 0.815774705,
+        "mean": 1.01908422,
+        "n": 24,
+        "positive": 24
+      },
+      "eligible": 112,
+      "leaveOnePlexOut": [
+        1.60043352,
+        1.66883072
+      ],
+      "missingByPlex": [
+        4,
+        4,
+        5
+      ],
+      "parent": {
+        "high": -0.0493633347,
+        "level": 97.5,
+        "low": -0.167280374,
+        "mean": -0.108321854,
+        "n": 99,
+        "positive": 34
+      },
+      "sameSuffix": [],
+      "selection": {
+        "case_flag": 0,
+        "diagnosis": 1,
+        "eligible": 112,
+        "qualified": 112,
+        "unpaired": 7
+      },
+      "site": {
+        "high": 1.67704603,
+        "level": 97.5,
+        "low": 1.3820804,
+        "mean": 1.52956321,
+        "n": 99,
+        "positive": 98
+      }
+    },
+    "discovery": {
+      "adjusted": {
+        "high": 1.93296946,
+        "level": 95,
+        "low": 1.70042434,
+        "mean": 1.8166969,
+        "n": 99,
+        "positive": 99
+      },
+      "adjustedPlex": {
+        "high": 1.94154673,
+        "level": 95,
+        "low": 1.70115501,
+        "mean": 1.82135087,
+        "n": 25,
+        "positive": 25
+      },
+      "assignment": {
+        "126/127N": 25,
+        "127C/128N": 25,
+        "128C/129N": 25,
+        "129C/130N": 24
+      },
+      "centered": {
+        "high": 1.12206228,
+        "level": 95,
+        "low": 0.908996588,
+        "mean": 1.01552943,
+        "n": 99,
+        "positive": 97
+      },
+      "centeredPlex": {
+        "high": 1.1191818,
+        "level": 95,
+        "low": 0.913029102,
+        "mean": 1.01610545,
+        "n": 25,
+        "positive": 25
+      },
+      "eligible": 99,
+      "leaveOnePlexOut": [
+        1.79510907,
+        1.8368819
+      ],
+      "missingByPlex": [],
+      "parent": {
+        "high": -0.00509480733,
+        "level": 95,
+        "low": -0.0956036842,
+        "mean": -0.0503492458,
+        "n": 99,
+        "positive": 40
+      },
+      "sameSuffix": [],
+      "selection": {
+        "case_flag": 0,
+        "different_plex": 2,
+        "eligible": 99,
+        "qualified": 99,
+        "unpaired": 9
+      },
+      "site": {
+        "high": 1.88548362,
+        "level": 95,
+        "low": 1.64721169,
+        "mean": 1.76634766,
+        "n": 99,
+        "positive": 99
+      }
+    },
+    "icpc_b": {
+      "adjusted": {
+        "high": 0.919013865,
+        "level": 97.5,
+        "low": 0.604144427,
+        "mean": 0.761579146,
+        "n": 101,
+        "positive": 93
+      },
+      "adjustedPlex": {
+        "high": 0.917215234,
+        "level": 97.5,
+        "low": 0.627962472,
+        "mean": 0.772588853,
+        "n": 31,
+        "positive": 30
+      },
+      "assignment": {
+        "127C/127N": 28,
+        "128C/128N": 22,
+        "129C/128C": 1,
+        "129C/129N": 25,
+        "130C/130N": 25
+      },
+      "centered": {
+        "high": 0.460447885,
+        "level": 97.5,
+        "low": 0.2541864,
+        "mean": 0.357317143,
+        "n": 101,
+        "positive": 82
+      },
+      "centeredPlex": {
+        "high": 0.502034719,
+        "level": 97.5,
+        "low": 0.253711905,
+        "mean": 0.377873312,
+        "n": 31,
+        "positive": 29
+      },
+      "eligible": 101,
+      "leaveOnePlexOut": [
+        0.741590831,
+        0.792912219
+      ],
+      "missingByPlex": [],
+      "parent": {
+        "high": -0.03468149,
+        "level": 97.5,
+        "low": -0.156480138,
+        "mean": -0.0955808138,
+        "n": 101,
+        "positive": 31
+      },
+      "sameSuffix": [
+        0.738984681
+      ],
+      "selection": {
+        "case_flag": 9,
+        "diagnosis": 23,
+        "eligible": 101,
+        "qualified": 83
+      },
+      "site": {
+        "high": 0.833300819,
+        "level": 97.5,
+        "low": 0.498695846,
+        "mean": 0.665998332,
+        "n": 101,
+        "positive": 87
+      }
+    },
+    "qualified": {
+      "adjusted": {
+        "high": 0.975719563,
+        "level": 97.5,
+        "low": 0.682567072,
+        "mean": 0.829143317,
+        "n": 83,
+        "positive": 79
+      },
+      "adjustedPlex": {
+        "high": 0.970945541,
+        "level": 97.5,
+        "low": 0.722791341,
+        "mean": 0.846868441,
+        "n": 31,
+        "positive": 31
+      },
+      "assignment": {
+        "127C/127N": 24,
+        "128C/128N": 17,
+        "129C/128C": 1,
+        "129C/129N": 20,
+        "130C/130N": 21
+      },
+      "centered": {
+        "high": 0.479501842,
+        "level": 97.5,
+        "low": 0.25762094,
+        "mean": 0.368561391,
+        "n": 83,
+        "positive": 68
+      },
+      "centeredPlex": {
+        "high": 0.523195827,
+        "level": 97.5,
+        "low": 0.259635092,
+        "mean": 0.39141546,
+        "n": 31,
+        "positive": 29
+      },
+      "eligible": 83,
+      "leaveOnePlexOut": [
+        0.814152115,
+        0.851719606
+      ],
+      "missingByPlex": [],
+      "parent": {
+        "high": -0.029960675,
+        "level": 97.5,
+        "low": -0.17032208,
+        "mean": -0.100141378,
+        "n": 83,
+        "positive": 25
+      },
+      "sameSuffix": [
+        0.738984681
+      ],
+      "site": {
+        "high": 0.885560777,
+        "level": 97.5,
+        "low": 0.572443102,
+        "mean": 0.729001939,
+        "n": 83,
+        "positive": 73
+      }
+    },
+    "recentered": {
+      "adjusted": {
+        "high": 0.975719563,
+        "level": 97.5,
+        "low": 0.682567072,
+        "mean": 0.829143317,
+        "n": 83,
+        "positive": 79
+      },
+      "adjustedPlex": {
+        "high": 0.970945541,
+        "level": 97.5,
+        "low": 0.722791341,
+        "mean": 0.846868441,
+        "n": 31,
+        "positive": 31
+      },
+      "assignment": {
+        "127C/127N": 24,
+        "128C/128N": 17,
+        "129C/128C": 1,
+        "129C/129N": 20,
+        "130C/130N": 21
+      },
+      "centered": {
+        "high": 0.482071781,
+        "level": 97.5,
+        "low": 0.260207467,
+        "mean": 0.371139624,
+        "n": 83,
+        "positive": 68
+      },
+      "centeredPlex": {
+        "high": 0.526457457,
+        "level": 97.5,
+        "low": 0.262082997,
+        "mean": 0.394270227,
+        "n": 31,
+        "positive": 29
+      },
+      "eligible": 83,
+      "leaveOnePlexOut": [
+        0.814152115,
+        0.851719606
+      ],
+      "missingByPlex": [],
+      "parent": {
+        "high": -0.029960675,
+        "level": 97.5,
+        "low": -0.17032208,
+        "mean": -0.100141378,
+        "n": 83,
+        "positive": 25
+      },
+      "sameSuffix": [
+        0.738984681
+      ],
+      "site": {
+        "high": 0.885560777,
+        "level": 97.5,
+        "low": 0.572443102,
+        "mean": 0.729001939,
+        "n": 83,
+        "positive": 73
+      }
+    },
+    "taiwan": {
+      "adjusted": {
+        "high": 0.930281797,
+        "level": 95,
+        "low": 0.65574371,
+        "mean": 0.793012754,
+        "n": 70,
+        "positive": 66
+      },
+      "adjustedPlex": {
+        "high": 0.928064779,
+        "level": 95,
+        "low": 0.650347119,
+        "mean": 0.789205949,
+        "n": 20,
+        "positive": 20
+      },
+      "assignment": {
+        "127C/127N": 18,
+        "128C/128N": 17,
+        "129C/129N": 17,
+        "130C/130N": 18
+      },
+      "centered": {
+        "high": 0.714269063,
+        "level": 95,
+        "low": 0.52292308,
+        "mean": 0.618596072,
+        "n": 70,
+        "positive": 67
+      },
+      "centeredPlex": {
+        "high": 0.6947652,
+        "level": 95,
+        "low": 0.529185386,
+        "mean": 0.611975293,
+        "n": 20,
+        "positive": 20
+      },
+      "eligible": 74,
+      "leaveOnePlexOut": [
+        0.768817834,
+        0.821653469
+      ],
+      "missingByPlex": [
+        4
+      ],
+      "parent": {
+        "high": -0.31313604,
+        "level": 95,
+        "low": -0.418095527,
+        "mean": -0.365615783,
+        "n": 70,
+        "positive": 2
+      },
+      "sameSuffix": [],
+      "selection": {
+        "case_flag": 0,
+        "diagnosis": 8,
+        "eligible": 74,
+        "qualified": 74
+      },
+      "site": {
+        "high": 0.576973765,
+        "level": 95,
+        "low": 0.277820175,
+        "mean": 0.42739697,
+        "n": 70,
+        "positive": 48
+      }
+    }
+  },
+  "reference": {
+    "difference": -0.104061276,
+    "ordinal": [
+      0.00227950283,
+      -0.236327861,
+      -0.0751115056,
+      -0.107085241
+    ],
+    "parent": [
+      0.0980282654,
+      -0.0217977781,
+      0.0559048186,
+      0.0636572853
+    ],
+    "parentMean": 0.0489481478,
+    "site": [
+      0.100307768,
+      -0.258125639,
+      -0.019206687,
+      -0.0434279555
+    ],
+    "siteMean": -0.0551131283
+  },
+  "screen": {
+    "distinct_passing_genes": 893,
+    "matched_plexes": 25,
+    "median": 0.905723326,
+    "medianCentered": 0.104761752,
+    "passed_all": 1207,
+    "passed_q": 5081,
+    "positive": 6882,
+    "q": 1.35787867e-36,
+    "registered_pairs": 101,
+    "same_plex_pairs": 99,
+    "tested_sites": 7178
+  },
+  "sequences": {
+    "ENSP00000258198.2": {
+      "length": 492,
+      "serine": 194,
+      "sha256": "76863afb5020009cb2f14466ddc04408fadc40d9ee0df31b32d28c07ac5bb520"
+    },
+    "NP_001273086.1": {
+      "length": 415,
+      "serine": 117,
+      "sha256": "ea8bbec3aba7c335edb542a062ec67b626ba0cd334f0927235835dc7c0e0189e"
+    },
+    "NP_001310884.1": {
+      "length": 453,
+      "serine": 155,
+      "sha256": "13eb2ca3bca65869ab64c778ca945bb5083d682f9b9d449ba7ff7eff390cf374"
+    },
+    "NP_006132.1": {
+      "length": 492,
+      "serine": 194,
+      "sha256": "76863afb5020009cb2f14466ddc04408fadc40d9ee0df31b32d28c07ac5bb520"
+    }
+  },
+  "taiwanSensitivity": {
+    "block_1_adjusted_difference": {
+      "high": 0.924844656,
+      "low": 0.651057129,
+      "mean": 0.787950892,
+      "n": 70
+    },
+    "block_2_adjusted_difference": {
+      "high": 0.939936901,
+      "low": 0.656212329,
+      "mean": 0.798074615,
+      "n": 70
+    },
+    "centered_adjusted_difference": {
+      "high": 0.714269063,
+      "low": 0.52292308,
+      "mean": 0.618596072,
+      "n": 70
+    }
+  }
+}
