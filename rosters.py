@@ -142,7 +142,6 @@ def generate():
                 )
             )
         stages[label] = roster
-        print(label, dict(counts))
         save(WORK / (label + "-selection.json"), dict(counts))
         save(WORK / (label + "-roster.json"), roster)
     return stages

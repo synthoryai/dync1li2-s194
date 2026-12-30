@@ -34,7 +34,7 @@ def line(a, style):
     return f'<div class="line {style}" aria-hidden="true"><i style="left:{left:.4f}%;width:{width:.4f}%"></i><b style="left:{mid:.4f}%"></b></div>'
 
 
-def forest(plex):
+def forest(plex, cohorts=cohorts):
     suffix = "Plex" if plex else ""
     slices = []
     for key, label in list(labels.items())[:5]:
@@ -56,7 +56,7 @@ def forest(plex):
     return "".join(slices)
 
 
-def components():
+def components(cohorts=cohorts):
     rows = []
     for k, label in list(labels.items())[:5]:
         r = cohorts[k]
@@ -89,14 +89,16 @@ def components():
     return "".join(rows)
 
 
-def main():
+def main(output=DOC, data=data):
+    cohorts = data["cohorts"]
     doc = (ROOT / "article.html").read_text(encoding="utf8")
     ref = data["reference"]
     tags = {
-        "PAIRS": forest(False),
-        "PLEXES": forest(True),
-        "TABLE": components(),
+        "PAIRS": forest(False, cohorts),
+        "PLEXES": forest(True, cohorts),
+        "TABLE": components(cohorts),
         "CONTROL": signed(ref["difference"]),
+        "ORDINAL": ", ".join(signed(x) for x in ref["ordinal"]),
         "CSITE": signed(ref["siteMean"]),
         "CPARENT": signed(ref["parentMean"]),
         "CENTERS": signed(cohorts["recentered"]["centered"]["mean"]),
@@ -110,8 +112,10 @@ def main():
     for k, v in tags.items():
         doc = doc.replace("@@" + k + "@@", v)
     assert "@@" not in doc
-    (DOC / "index.html").write_bytes(doc.encode())
-    with (DOC / "estimates.csv").open("w", newline="", encoding="utf8") as file:
+    if output != DOC:
+        (output / "prior.json").write_bytes((DOC / "prior.json").read_bytes())
+    (output / "index.html").write_bytes(doc.encode())
+    with (output / "estimates.csv").open("w", newline="", encoding="utf8") as file:
         w = csv.writer(file, lineterminator="\n")
         w.writerow(
             [

@@ -33,7 +33,7 @@ figure{margin:24px 0}figure h3{margin:0}button{font:inherit;color:var(--green);p
 .tracks:before{content:"";position:absolute;left:25%;height:100%;border-left:1px dashed var(--quiet)}.line{height:26px;position:relative}
 .primary{color:var(--green)}.secondary{color:var(--rust)}.line i,.line b{position:absolute;top:50%;background:currentColor}
 .line i{height:2px;transform:translateY(-50%)}.line b{width:11px;height:11px;transform:translate(-50%,-50%);border-radius:50%}.secondary b{border-radius:1px}
-.num{display:flex;align-items:baseline;justify-content:flex-end;gap:8px;font-size:14px;line-height:26px;font-variant-numeric:tabular-nums}.num span{color:var(--ink)}.num em{display:none}
+.num{display:flex;align-items:baseline;justify-content:flex-end;gap:8px;font-size:14px;line-height:26px;font-variant-numeric:tabular-nums}.num span{color:var(--ink)}.num em{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 figcaption{border-top:1px solid var(--hair);padding-top:12px}.view-title{font-weight:bold;color:var(--green);font-size:14px}
 table{border-collapse:collapse;width:100%;font:15px/1.4 Arial,sans-serif;font-variant-numeric:tabular-nums;margin:18px 0}
 td,th{text-align:right;padding:12px 8px;border-bottom:1px solid var(--hair)}th:first-child{text-align:left}thead{background:var(--soft)}th{font-weight:600}
@@ -45,13 +45,23 @@ details{margin:15px 0;padding:14px 0;border-block:1px solid var(--hair);font-siz
 @media screen and (max-width:670px){
 body{font-size:16px}header{padding:16px 0}.eyebrow{margin-top:27px}.abstract{padding:17px 16px}.abstract p{font-size:17px}
 .cohort,.scale{display:block}.scale div:not(.ticks){display:none}.series{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
-.tracks{margin:7px 0}.num{font-size:13px;gap:5px;line-height:1.65}.num em{display:block;margin-right:auto;font-style:normal}.legend{font-size:13px}
+.tracks{margin:7px 0}.num{font-size:13px;gap:5px;line-height:1.65}.num em{position:static;clip-path:none;width:auto;height:auto;display:block;margin-right:auto;font-style:normal}.legend{font-size:13px}
 table,tbody,tr{display:block}table{font-size:14px}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 tbody th,td{display:block;text-align:left;padding:5px 9px;border:none}tbody th{background:var(--soft);padding:9px}
 td{display:flex;justify-content:space-between}td:before{content:attr(data-label);color:var(--quiet)}tr{margin-bottom:10px;border:1px solid var(--hair)}
 }
 @media print{body{background:white;font-size:11pt}header,nav,.controls,.links{display:none}.cohort,.scale{grid-template-columns:128px 1fr 184px;gap:12px}
 .num{font-size:12px}.cohort,table,aside,pre{break-inside:avoid}h2,h3{break-after:avoid}.line i,.line b,pre{print-color-adjust:exact}a{text-decoration:none}}
+
+.receipt{background:#e8f0eb;border-left:4px solid #21624d;padding:16px;margin:18px 0;font:15px/1.6 system-ui;overflow-wrap:anywhere}
+button:focus-visible,a:focus-visible{outline:3px solid #9d4d22;outline-offset:4px}
+.enlarge{font:600 14px system-ui;color:#215743;background:white;border:1px solid;border-radius:5px;padding:8px 12px;cursor:pointer;margin:8px 0}
+dialog{width:min(1150px,94vw);max-width:94vw;box-sizing:border-box;background:#fffefa;color:inherit;border:1px solid #bccec2;padding:clamp(12px,3vw,32px);max-height:92vh;overflow:auto}
+dialog::backdrop{background:#112d25ab}
+dialog figure{min-width:700px;font-size:18px;margin:12px 0}
+dialog .close{position:sticky;left:0;top:0;z-index:4}
+dialog .num,dialog .series,dialog .note{font-size:16px}
+@media print{.enlarge,dialog,.controls{display:none!important}.panel[hidden],#donor[hidden],#plex[hidden]{display:block!important}#plex:before{content:"By plex";font-weight:bold}#donor:before{content:"By donor";font-weight:bold}figure{break-inside:auto}body{print-color-adjust:exact}.receipt{font-size:9pt}}
 </style>
 </head>
 <body>
@@ -66,7 +76,7 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 <p><strong>Background</strong>Earlier CPTAC analyses identified a positive S194 association. We asked whether the signal recurred after accounting for parent protein abundance in additional lung adenocarcinoma tissue pairs.</p>
 <p><strong>Methods</strong>For each donor we calculated tumor minus adjacent log₂ ratios separately for the phosphosite and parent protein, then subtracted the protein difference. We analyzed two sample sets from each of the CPTAC and Taiwan programs and checked reporter assignments, missing measurements and median centering.</p>
 <p><strong>Results</strong>The initial Taiwan estimate was +0.793 log₂ (95% CI +0.656 to +0.930) in 70 complete pairs. Further estimates were +1.638 in CPTAC-B and +0.762 in ICPC-B. In a post hoc centering check, ICPC-B fell to +0.357. Excluding 18 pairs flagged by the repository yielded +0.829 before centering and +0.369 after it.</p>
-<p><strong>Conclusions</strong>The direction recurred. The +0.50 study margin did not hold consistently across processing choices. Tissue and reporter assignment remain coupled. Bulk measurements cannot establish absolute site occupancy or a tumor-cell mechanism.</p>
+<p><strong>Conclusions</strong>The direction recurred. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11530918/">PhosCancer</a> had already reported an adjusted association. The +0.50 study margin did not hold consistently across processing choices. Tissue and reporter assignment remain coupled. Bulk measurements cannot establish absolute site occupancy or a tumor-cell mechanism.</p>
 </section>
 <div class="links"><a href="evidence.json">Aggregate results · JSON</a><a href="estimates.csv">Estimates · CSV</a><a href="https://github.com/synthoryai/dync1li2-s194/actions/workflows/reproduce.yml">Reproduction runs ↗</a></div>
 <section id="results"><h2>How large was the difference?</h2>
@@ -80,7 +90,7 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 <div id="plex" hidden><div class="cohort"><div class="series"><strong>CPTAC-A</strong><span>25 plexes · 95% CI</span></div><div class="tracks"><div class="line primary" aria-hidden="true"><i style="left:85.0578%;width:12.0196%"></i><b style="left:91.0675%"></b></div><div class="line secondary" aria-hidden="true"><i style="left:45.6515%;width:10.3076%"></i><b style="left:50.8053%"></b></div></div><div class="means"><div class="num primary"><em>Deposited</em><strong>+1.821</strong> <span>(+1.701 to +1.942)</span></div><div class="num secondary"><em>Centered</em><strong>+1.016</strong> <span>(+0.913 to +1.119)</span></div></div></div><div class="cohort"><div class="series"><strong>ICPC-A</strong><span>20 plexes · 95% CI</span></div><div class="tracks"><div class="line primary" aria-hidden="true"><i style="left:32.5174%;width:13.8859%"></i><b style="left:39.4603%"></b></div><div class="line secondary" aria-hidden="true"><i style="left:26.4593%;width:8.2790%"></i><b style="left:30.5988%"></b></div></div><div class="means"><div class="num primary"><em>Deposited</em><strong>+0.789</strong> <span>(+0.650 to +0.928)</span></div><div class="num secondary"><em>Centered</em><strong>+0.612</strong> <span>(+0.529 to +0.695)</span></div></div></div><div class="cohort"><div class="series"><strong>CPTAC-B</strong><span>24 plexes · 97.5% CI</span></div><div class="tracks"><div class="line primary" aria-hidden="true"><i style="left:71.8659%;width:20.1487%"></i><b style="left:81.9403%"></b></div><div class="line secondary" aria-hidden="true"><i style="left:40.7887%;width:20.3310%"></i><b style="left:50.9542%"></b></div></div><div class="means"><div class="num primary"><em>Deposited</em><strong>+1.639</strong> <span>(+1.437 to +1.840)</span></div><div class="num secondary"><em>Centered</em><strong>+1.019</strong> <span>(+0.816 to +1.222)</span></div></div></div><div class="cohort"><div class="series"><strong>ICPC-B</strong><span>31 plexes · 97.5% CI</span></div><div class="tracks"><div class="line primary" aria-hidden="true"><i style="left:31.3981%;width:14.4626%"></i><b style="left:38.6294%"></b></div><div class="line secondary" aria-hidden="true"><i style="left:12.6856%;width:12.4161%"></i><b style="left:18.8937%"></b></div></div><div class="means"><div class="num primary"><em>Deposited</em><strong>+0.773</strong> <span>(+0.628 to +0.917)</span></div><div class="num secondary"><em>Centered</em><strong>+0.378</strong> <span>(+0.254 to +0.502)</span></div></div></div><div class="cohort"><div class="series"><strong>ICPC-B · qualified</strong><span>31 plexes · 97.5% CI</span></div><div class="tracks"><div class="line primary" aria-hidden="true"><i style="left:36.1396%;width:12.4077%"></i><b style="left:42.3434%"></b></div><div class="line secondary" aria-hidden="true"><i style="left:12.9818%;width:13.1780%"></i><b style="left:19.5708%"></b></div></div><div class="means"><div class="num primary"><em>Deposited</em><strong>+0.847</strong> <span>(+0.723 to +0.971)</span></div><div class="num secondary"><em>Centered</em><strong>+0.391</strong> <span>(+0.260 to +0.523)</span></div></div></div></div>
 <figcaption><span id="unit" class="view-title" aria-live="polite">Each complete donor pair has equal weight.</span> A plex is a set of samples measured together. The alternative view weights each contributing plex mean equally. Intervals are two-sided t intervals. ICPC-B qualified is a subset of ICPC-B. The two rows share patients.</figcaption>
 </figure>
-<p>ICPC-A was the prespecified Taiwan validation. The 95% donor intervals on the deposited and centered scales both cleared +0.50 in ICPC-A. In ICPC-B, the centered donor interval was +0.254 to +0.460. The equal-plex interval was +0.254 to +0.502, just spanning the margin. The positive direction is more consistent than the magnitude.</p>
+<p>The <a href="https://github.com/synthoryai/dync1li2-s194/blob/main/protocols/TAIWAN_PREDICTION.md">Taiwan validation</a> and <a href="https://github.com/synthoryai/dync1li2-s194/blob/main/protocols/LUNG_PLAN.md">subsequent comparisons</a> followed internal plans made public retrospectively. In ICPC-A the site increased by +0.427 log₂ units and the parent protein decreased by −0.366, yielding +0.793 after subtraction. The 95% donor intervals on the deposited and centered scales both cleared +0.50 in ICPC-A. In ICPC-B, the centered donor interval was +0.254 to +0.460. The equal-plex interval was +0.254 to +0.502, just spanning the margin. The positive direction is more consistent than the magnitude.</p>
 <h3>Site and parent contributions</h3>
 <table><thead><tr><th>Sample set</th><th>Complete</th><th>Site</th><th>Parent</th><th>Positive<br>deposited</th><th>Positive<br>centered</th></tr></thead><tbody><tr><th scope="row">CPTAC-A</th><td data-label="Complete">99/99</td><td data-label="Site">+1.766</td><td data-label="Parent">−0.050</td><td data-label="Positive · deposited">99/99</td><td data-label="Positive · centered">97/99</td></tr><tr><th scope="row">ICPC-A</th><td data-label="Complete">70/74</td><td data-label="Site">+0.427</td><td data-label="Parent">−0.366</td><td data-label="Positive · deposited">66/70</td><td data-label="Positive · centered">67/70</td></tr><tr><th scope="row">CPTAC-B</th><td data-label="Complete">99/112</td><td data-label="Site">+1.530</td><td data-label="Parent">−0.108</td><td data-label="Positive · deposited">98/99</td><td data-label="Positive · centered">96/99</td></tr><tr><th scope="row">ICPC-B</th><td data-label="Complete">101/101</td><td data-label="Site">+0.666</td><td data-label="Parent">−0.096</td><td data-label="Positive · deposited">93/101</td><td data-label="Positive · centered">82/101</td></tr><tr><th scope="row">ICPC-B · qualified</th><td data-label="Complete">83/83</td><td data-label="Site">+0.729</td><td data-label="Parent">−0.100</td><td data-label="Positive · deposited">79/83</td><td data-label="Positive · centered">68/83</td></tr></tbody></table>
 <p class="note">Site and parent columns use <a href="https://proteomic.datacommons.cancer.gov/data-dictionary/CDAP_ProteinReports_description_20180914.pdf#page=8">deposited ratios</a> and give mean tumor-minus-adjacent log₂ differences. Positive counts refer to the adjusted difference. Complete pairs are shown over eligible pairs. The measurements are rounded independently.</p>
@@ -90,19 +100,19 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 <aside><h3>Why ICPC-B appears twice</h3>
 <p>The original follow-up plan used histology and pairing. It omitted the PDC qualification filter used in the earlier cohorts. In both assays, 18 of the 101 selected pairs had <a href="https://proteomic.datacommons.cancer.gov/pdc/data-dictionary/Aliquot">disqualified aliquots</a>. Nine also had a <a href="https://proteomic.datacommons.cancer.gov/pdc/data-dictionary/Case">disqualified case</a>. The status alone does not explain why.</p>
 <p>The post hoc quality check retained 83 pairs with qualified cases and aliquots in both assays. Their estimated difference was +0.829 (97.5% CI +0.683 to +0.976). Centering with the original feature panel gave +0.369 (+0.258 to +0.480). Reselecting the centering features using only these qualified pairs gave +0.371 (+0.260 to +0.482). The quality restriction preserved the result’s sensitivity to centering.</p></aside>
-<p>In ICPC-A, four missing pairs came from one entire plex. In CPTAC-B, 13 missing pairs came from three plexes, leaving 24 contributing plexes out of 27 in the PDC sample sheets. Site measurements were missing despite available parent measurements. No measurements were imputed. Systematic differences in the omitted specimens could affect the estimates.</p></section>
+<p>In ICPC-A, four missing pairs came from one entire plex. In CPTAC-B, 13 missing pairs came from three plexes, leaving 24 contributing plexes out of 27 in the PDC sample sheets. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12393171/">Satpathy et al.</a> describe 25 CPTAC-B plexes and a different processing pipeline. We used the deposited CDAP reports. The 25 versus 27 plex discrepancy remains unresolved. Site measurements were missing despite available parent measurements. No measurements were imputed. Systematic differences in the omitted specimens could affect the estimates.</p></section>
 <section id="channels"><h2>Can the reporter channels explain the signal?</h2>
 <p>Reporter labels distinguish samples measured together. If the label alters the two assays differently, subtracting the parent signal can leave a technical offset. The original Taiwan pairs assigned every tumor to C and adjacent tissue to N. The CPTAC-A discovery set used 74 C/N assignments and 25 unlettered 126 versus 127N assignments.</p>
 <p>Among 200 further complete pairs, 199 had tumor on C and adjacent tissue on N. The one 129C versus 128C pair gave +0.739. Its nominal reporter masses still differed. No pair reversed the C/N assignment, so these patient data cannot identify the contribution of reporter assignment separately from tissue.</p>
 <h3>Technical reference check</h3>
 <p>The <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7373300/">CPTAC process controls</a> use pooled WHIM breast xenograft materials. Repeated P93/P94 measurements allowed us to compare the same two materials under several channel assignments. We used the <a href="https://pdc.cancer.gov/data-dictionary/CDAP_ProteinReports_description_20180914.pdf#page=12">CDAP ratio order</a> to calculate the average of 127C/128C and 129N/130N minus 128N/129C on the log₂ scale.</p>
-<p>Across four technical runs per assay the mean contrast was −0.055 for the phosphopeptide and +0.049 for the protein. Their difference was <strong>−0.104 log₂</strong>. Acquisition dates differed between assays. The difference of means is unchanged by reordering runs.</p>
+<p>Across four technical runs per assay the mean contrast was −0.055 for the phosphopeptide and +0.049 for the protein. Their difference was <strong>−0.104 log₂</strong>. Acquisition dates differed between assays. Subtraction in recorded order gives +0.002, −0.236, −0.075, −0.107 log₂ units. These are unpaired runs, so individual differences depend on the arbitrary alignment. The difference of means is unchanged by reordering runs.</p>
 <p>This check found no large positive offset assuming a constant additive C-minus-N effect within each assay across nominal masses. It cannot calibrate the patient samples, exclude matrix-specific <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6169521/">reporter interference</a> or resolve arbitrary channel effects. We applied no correction. A direct test would reverse the tissue assignments or measure the same peptide and protein using an independent assay without these labels.</p>
 </section>
 <section id="methods"><h2>Methods and scientific scope</h2>
 <h3>How the site was selected</h3>
-<p>CPTAC-A contributed 99 of 101 pairs measured in the same plex. Among 7,178 qualifying sites, 5,081 passed the 5% Benjamini–Hochberg criterion for the magnitude test and 1,207 passed all consistency gates. DYNC1LI2 ranked first by adjusted p-value. Its discovery interval is descriptive because the site was selected using these data.</p>
-<p>The background shift was large. Of 7,178 tested sites, 6,882 had a positive adjusted mean. The median across sites fell from +0.906 to +0.105 log₂ after centering. Centering may remove both shared biology and technical differences. It cannot isolate either one.</p>
+<p>Of 101 qualified CPTAC-A pairs, 99 were measured in the same plex. We excluded the other two. Among 7,178 qualifying sites, 5,081 passed the 5% Benjamini–Hochberg criterion for the magnitude test and 1,207 passed all consistency gates. DYNC1LI2 ranked first by adjusted p-value among sites passing all consistency gates. See the <a href="https://github.com/synthoryai/dync1li2-s194/blob/main/protocols/DISCOVERY_PROTOCOL.md">discovery protocol</a> and <a href="evidence.json">screen summary</a>. Its discovery interval is descriptive because the site was selected using these data.</p>
+<p>The background shift was large. Of 7,178 tested sites, 6,882 had a positive adjusted mean. The median across sites fell from +0.906 to +0.105 log₂ after centering. Centering may remove both shared biology and technical differences. It cannot isolate either one. A new study could randomize reporter assignments across tissues and quantify the site and parent protein with matched standards.</p>
 <h3>Endpoint and uncertainty</h3>
 <p>We used deposited CDAP phosphosite log₂ ratios and gene-level unshared protein log₂ ratios. The adjustment fixes the protein coefficient at one. It differs from fitting a regression. Technical repeats in ICPC-A were averaged within each assay and donor. Patients contributed once per estimate.</p>
 <p>The +0.50 margin is a study-specific threshold. It has no established clinical meaning. The original discovery and Taiwan estimates have 95% t intervals. In the two later sets, 97.5% intervals address the two original follow-up comparisons by Bonferroni adjustment. Donor intervals assume independent donors. Shared plex effects can change their precision. Equal-plex intervals assume independent plexes and change the weighting. Intervals for exploratory checks are pointwise. The two B-set centering checks and the qualification restriction were added after inspecting the original results.</p>
@@ -111,12 +121,16 @@ td{display:flex;justify-content:space-between}td:before{content:attr(data-label)
 <p>The modified serine in <code>DFQDYMEPEEGCQGsPQR</code> and its one-arginine extension maps to S194 in <a href="https://www.ncbi.nlm.nih.gov/protein/NP_006132.1">NP_006132.1</a>, S155 in <a href="https://www.ncbi.nlm.nih.gov/protein/NP_001310884.1">NP_001310884.1</a> and S117 in <a href="https://www.ncbi.nlm.nih.gov/protein/NP_001273086.1">NP_001273086.1</a>. ENSP00000258198.2 has the same 492-residue sequence as NP_006132.1. The shared peptide does not resolve isoform use.</p>
 <p><a href="https://pubmed.ncbi.nlm.nih.gov/32467330/">Cultured-cell studies</a> connect LIC2 (DYNC1LI2) S194 phosphorylation with mitotic spindle orientation. Different proportions of dividing cells are one untested explanation for the bulk-tissue result. These data do not measure <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5548100/">absolute site occupancy</a>, identify a kinase, or establish a treatment effect.</p>
 <h3>Prior evidence</h3>
-<p><a href="https://ars.els-cdn.com/content/image/1-s2.0-S0092867420307443-mmc7.xlsx">Gillette et al., Table S7C and S7F</a> reported separate CPTAC site and protein contrasts. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11530918/">PhosCancer</a> previously reported a positive <a href="prior.json">adjusted S194 result</a> using regression residuals and an unpaired comparison. We identified the adjusted PhosCancer result after the Taiwan analysis. Both earlier analyses use CPTAC, so we classify this work as replication. Our contribution is a donor-paired reanalysis and assessment of reproducibility across sample sets and processing choices.</p>
+<p><a href="https://ars.els-cdn.com/content/image/1-s2.0-S0092867420307443-mmc7.xlsx">Tables S7C and S7F</a> of <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7373300/">Gillette et al.</a> reported separate CPTAC site and protein contrasts. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11530918/">PhosCancer</a> previously reported a positive <a href="prior.json">adjusted S194 result</a> using regression residuals and an unpaired comparison. We identified the adjusted PhosCancer result after the Taiwan analysis. This prior report disqualifies a fresh nomination under the <a href="https://github.com/synthoryai/dync1li2-s194/blob/main/protocols/DISCOVERY_PROTOCOL.md">original rule</a>. Both earlier analyses use CPTAC, so we classify this work as replication. Our contribution is a donor-paired reanalysis and assessment of reproducibility across sample sets and processing choices.</p>
 </section>
 <section id="reproduce"><h2>Reproduce the analysis</h2>
+<p class="note provenance">The <a href="https://github.com/synthoryai/dync1li2-s194/actions/runs/52614040898">reference run</a> checked the numerical results at <a href="https://github.com/synthoryai/dync1li2-s194/tree/7db84feeb485b92d1ebfeda2dbf0b54a4ac81c1f">7db84fe</a>. For the current revision, check <a href="https://github.com/synthoryai/dync1li2-s194/actions/workflows/reproduce.yml">Actions</a> for a successful <code>reproduce</code> job. Reproducing the calculation uses the same observations. Independent replication requires new participants.</p>
 <p>Use Python 3.13 in a fresh environment with Git and internet access. The pipeline obtains about 865 MB of public PDC files and the reference sequences. It checks hashes, rebuilds the sample sets, runs the site screen and validation analyses, and compares the aggregate results with this release.</p>
+<p class="note">Commands below use a POSIX shell. See the <a href="https://github.com/synthoryai/dync1li2-s194/blob/main/README.md">PowerShell instructions</a> for Windows.</p>
 <pre><code>git clone https://github.com/synthoryai/dync1li2-s194.git
 cd dync1li2-s194
+python -m venv .venv
+. .venv/bin/activate
 python -m pip install -r requirements.txt
 python reproduce.py
 python build_page.py
@@ -133,7 +147,7 @@ python -m unittest -v</code></pre>
 <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12393171/">Satpathy et al. · Taiwan ICPC-B</a> · <a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000563">PDC000563</a> and <a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000564">PDC000564</a></li>
 <li>Repeated P93/P94 reference materials · <a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000154">PDC000154</a> and <a href="https://proteomic.datacommons.cancer.gov/pdc/study/PDC000155">PDC000155</a></li>
 </ul>
-<p class="note">Data used in this publication were generated by the Clinical Proteomic Tumor Analysis Consortium (CPTAC) and the International Cancer Proteogenome Consortium (ICPC), including Academia Sinica in Taiwan, and obtained through the NCI Proteomic Data Commons. Analyses and interpretations are those of Synthory.</p>
+<p class="note">Data used in this publication were generated by the Clinical Proteomic Tumor Analysis Consortium (CPTAC) and the International Cancer Proteogenome Consortium (ICPC), including Academia Sinica in Taiwan, and obtained through the NCI Proteomic Data Commons. Synthory performed this reanalysis with internal computational checks and specialist AI review. This note has not undergone external human peer review.</p>
 </section>
 </main>
 <footer><span>Synthory Research · 29 December 2026</span><a href="https://github.com/synthoryai/dync1li2-s194">Code and records ↗</a></footer>
@@ -150,6 +164,32 @@ controls.addEventListener('click',e=>{
  }
  document.getElementById('unit').textContent=id==='plex'?'Each contributing plex mean has equal weight.':'Each complete donor pair has equal weight.';
 });
+</script>
+<script>
+(() => {
+ const chart=document.querySelector('figure');
+ if(!chart || typeof HTMLDialogElement==='undefined')return;
+ const open=document.createElement('button');
+ open.className='enlarge'; open.type='button'; open.textContent='Enlarge figure';
+ const modal=document.createElement('dialog');
+ modal.setAttribute('aria-label','Enlarged figure');
+ const close=open.cloneNode();close.classList.add('close');close.textContent='Close figure';
+ chart.after(open);document.body.append(modal);
+ open.onclick=()=>{
+  const copy=chart.cloneNode(true);
+  copy.querySelectorAll('.controls,[hidden]').forEach(el=>el.remove());
+  const selected=chart.querySelector('[aria-pressed=true]');
+  for(const el of [copy,...copy.querySelectorAll('[id]')])if(el.id)el.id='large-'+el.id;
+  for(const el of [copy,...copy.querySelectorAll('[aria-labelledby]')]){
+   if(el.hasAttribute('aria-labelledby'))el.setAttribute('aria-labelledby',el.getAttribute('aria-labelledby').split(' ').map(id=>'large-'+id).join(' '));
+  }
+  modal.replaceChildren(close);
+  if(selected)modal.append(' '+selected.textContent);
+  modal.append(copy);modal.showModal();modal.scrollTo(0,0);close.focus();
+ };
+ close.onclick=()=>modal.close();
+ modal.onclose=()=>{modal.replaceChildren();open.focus()};
+})();
 </script>
 </body>
 </html>

@@ -26,4 +26,6 @@ jobs:
           name: aggregate-results
           path: |
             work/evidence.json
-            docs/estimates.csv
+            work/estimates.csv
+            work/index.html
+            work/prior.json

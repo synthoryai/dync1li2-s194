@@ -1,7 +1,7 @@
 """Retrieve the public PDC releases and metadata. Never log signed download URLs."""
 
 from pathlib import Path
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import json
 import time
@@ -113,13 +113,29 @@ def retrieve_study(num):
     metadata(num)
     for z in INDEX[num]["files"]:
         download(num, z)
-    print("Verified PDC000" + num, flush=True)
 
 
-def fetch():
+
+def fetch(progress=None):
     WORK.mkdir(exist_ok=True)
+    files = [f for row in INDEX.values() for f in row["files"]]
+    cached = sum(f["bytes"] for f in files if (WORK / f["name"]).is_file())
+    total = sum(f["bytes"] for f in files)
+    verified = 0
     with ThreadPoolExecutor(max_workers=3) as pool:
-        list(pool.map(retrieve_study, INDEX))
+        jobs = {pool.submit(retrieve_study, num): num for num in INDEX}
+        for done in as_completed(jobs):
+            done.result()
+            verified += sum(f["bytes"] for f in INDEX[jobs[done]]["files"])
+            if progress:
+                progress.update(verified / total, f"{verified / 1e6:.1f} / {total / 1e6:.1f} MB")
+    if progress:
+        detail = []
+        if total > cached:
+            detail.append(f"{total - cached:,} bytes downloaded")
+        if cached:
+            detail.append(f"{cached:,} bytes cached")
+        progress.advance(", ".join(detail))
 
 
 if __name__ == "__main__":

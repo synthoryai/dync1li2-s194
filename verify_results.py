@@ -231,9 +231,6 @@ def verify_calculations(evidence):
     r = evidence["reference"]
     verify_reference(r)
     assert math.isclose(np.mean(r["ordinal"]), r["difference"], abs_tol=1e-8)
-    print(
-        "Verified discovery FDR, paired estimates, intervals, signs, centering, plex weighting, status restriction and reference contrast."
-    )
 
 
 if __name__ == "__main__":
