@@ -2,7 +2,9 @@
 
 [Read the study](https://synthoryai.github.io/dync1li2-s194/) · [Methods and decisions](METHODS.md) · [Estimates](docs/estimates.csv) · [Aggregate results](docs/evidence.json) · [Reproduction runs](https://github.com/synthoryai/dync1li2-s194/actions/workflows/reproduce.yml)
 
-**The phosphosite signal increased relative to its parent protein across four sample sets. The size of that increase depended on processing.** For each patient, we calculated the tumor-minus-adjacent difference in log₂ phosphosite signal and subtracted the analogous protein difference. The mean of those contrasts was positive before and after within-sample median centering.
+**The phosphosite signal increased relative to its parent protein across four sample sets. The size of that increase depended on processing.** This replicates an earlier CPTAC association. Reporter assignment tracked tissue type, and the calculation cannot establish site occupancy.
+
+For each patient, we calculated the tumor-minus-adjacent difference in log₂ phosphosite signal and subtracted the analogous protein difference. The mean of those contrasts was positive before and after within-sample median centering.
 
 | Series | Complete / eligible | Deposited mean (CI) | Centered mean (CI) |
 |---|---:|---:|---:|
